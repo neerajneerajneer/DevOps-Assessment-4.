@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local security scan reports
+trivy-report.json
+trivy-before.json
+trivy-after.json
+
+# Local environment and credentials
+.env
+.env.*
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.tfvars.json
