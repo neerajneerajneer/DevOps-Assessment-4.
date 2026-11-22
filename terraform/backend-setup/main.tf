@@ -4,7 +4,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "terraform_state" {
-  bucket = "REPLACE_WITH_YOUR_UNIQUE_BUCKET_NAME"
+  bucket = "devops-tfstate-178341315622"
 }
 
 resource "aws_s3_bucket_versioning" "terraform_state" {
@@ -48,4 +48,5 @@ resource "aws_dynamodb_table" "terraform_locks" {
     Name = "devops-terraform-locks"
   }
 }
+
 
